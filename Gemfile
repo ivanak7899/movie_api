@@ -29,7 +29,7 @@ gem "bootsnap", require: false
 # Use Rack CORS for handling Cross-Origin Resource Sharing (CORS), making cross-origin Ajax possible
 # gem "rack-cors"
 
-gem "blueprinter", "~> 1.2"
+gem "blueprinter", "~> 1.3"
 gem "bcrypt", "~> 3.1.21"
 gem "pundit"
 
